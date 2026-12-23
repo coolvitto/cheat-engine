@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cheat Engine 7.6.6\n"
+"Project-Id-Version: Cheat Engine 7.7.3\n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
 "Last-Translator: coolvitto\n"
@@ -45,7 +45,7 @@ msgstr "このダイアグラム画像を保存するファイル名を入力し
 
 #: pseudocodediagram-pfpp
 msgid "PNG files (*.PNG )|*.PNG"
-msgstr "PNGファイル (*.PNG)|*.PNG"
+msgstr "PNG ファイル (*.PNG)|*.PNG"
 
 #: pseudocodediagram-close
 msgid "Close"
@@ -65,7 +65,7 @@ msgstr "トレーサウィンドウからのパスを表示"
 
 #: pseudocodediagram-tsa
 msgid "Tracer starting at %8x (%s)"
-msgstr "トレーサ開始位置：%8x (%s)"
+msgstr "トレーサ開始位置 : %8x (%s)"
 
 #: pseudocodediagram-tp
 msgid "Tracer paths"
@@ -73,7 +73,7 @@ msgstr "トレーサパス"
 
 #: pseudocodediagram-wtwsbu
 msgid "Which tracer window shall be used?"
-msgstr "どのトレーサウィンドウを使用しますか？"
+msgstr "どのトレーサウィンドウを使用しますか?"
 
 #: pseudocodediagram-ntwrv
 msgid "No tracerform with results visible"
@@ -173,19 +173,19 @@ msgstr "[ダイアグラム情報]"
 
 #: pseudocodediagram-fstart
 msgid " Function start: 0x%X"
-msgstr " 関数開始：0x%X"
+msgstr " 関数開始 : 0x%X"
 
 #: pseudocodediagram-fstop
 msgid " Function stop: 0x%X"
-msgstr " 関数終了：0x%X"
+msgstr " 関数終了 : 0x%X"
 
 #: pseudocodediagram-dbc
 msgid " Diagram blocks count: %d"
-msgstr " ダイアグラムブロック数：%d"
+msgstr " ダイアグラムブロック数 : %d"
 
 #: pseudocodediagram-dlc
 msgid " Diagram links count: %d"
-msgstr " ダイアグラムリンク数：%d"
+msgstr " ダイアグラムリンク数 : %d"
 
 #: pseudocodediagram-diagram
 msgid "Diagram"

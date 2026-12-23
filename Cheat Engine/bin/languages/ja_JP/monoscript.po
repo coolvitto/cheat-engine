@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cheat Engine 7.6.6\n"
+"Project-Id-Version: Cheat Engine 7.7.3\n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
 "Last-Translator: coolvitto\n"
@@ -13,19 +13,19 @@ msgstr ""
 
 #: monoscript-FITM
 msgid "Failure injecting the MonoDatacollector dll"
-msgstr "MonoDatacollector DLLの注入に失敗"
+msgstr "MonoDatacollector DLL の注入に失敗"
 
 #: monoscript-DYWTL
 msgid "Do you wish to let the mono extention figure out the name and start address? If it's not a proper object this may crash the target."
-msgstr "Mono拡張に名前と開始アドレスを推測させますか？適切なオブジェクトでない場合、対象がクラッシュする可能性があります。"
+msgstr "Mono 拡張に名前と開始アドレスを推測させますか? 適切なオブジェクトでない場合、対象がクラッシュする可能性があります。"
 
 #: monoscript-IO
 msgid "Instances of "
-msgstr "のインスタンス : "
+msgstr "インスタンス数 :"
 
 #: monoscript-WTAJG
 msgid "Warning: These are just guesses. Validate them yourself"
-msgstr "警告：これらは単なる推測です。ご自身で検証してください"
+msgstr "警告 : これらは単なる推測です。ご自身で検証してください"
 
 #: monoscript-AN
 msgid "address==nil"
@@ -69,7 +69,7 @@ msgstr "は有効な値ではありません"
 
 #: monoscript-IFT
 msgid "ILCode from %x to %x"
-msgstr "ILコード %x から %x"
+msgstr "IL コード %x から %x"
 
 #: monoscript-OX
 msgid "Offset %x"
@@ -81,11 +81,11 @@ msgstr "解決 "
 
 #: monoscript-XSTS
 msgid "%x : %s (type: %s)"
-msgstr "%x：%s（型：%s）"
+msgstr "%x : %s (型 : %s)"
 
 #: monoscript-AYSYWTE
 msgid "Are you sure you wish to expand the whole tree? This can take a while and Cheat Engine may look like it has crashed (It has not)"
-msgstr "ツリー全体を展開しますか？これには時間がかかり、Cheat Engine がクラッシュしたように見える可能性があります（実際にはクラッシュしていません）"
+msgstr "ツリー全体を展開しますか? これには時間がかかり、Cheat Engine がクラッシュしたように見える可能性があります (実際にはクラッシュしていません)"
 
 #: monoscript-FTL
 msgid "Failure to launch"
@@ -97,27 +97,27 @@ msgstr "Mono"
 
 #: monoscript-AMF
 msgid "Activate mono features"
-msgstr "Mono機能を有効化"
+msgstr "Mono 機能を有効化"
 
 #: monoscript-DM
 msgid "Dissect mono"
-msgstr "Mono解析"
+msgstr "Mono 解析"
 
 #: monoscript-TMHFTI
 msgid "The mono handler failed to initialize"
-msgstr "Monoハンドラの初期化に失敗"
+msgstr "Mono ハンドラの初期化に失敗"
 
 #: monoscript-IPMN
 msgid "Invalid parameters (Methodname could not be determined)"
-msgstr "無効なパラメータ（メソッド名を特定できません）"
+msgstr "無効なパラメータ (メソッド名を特定できません)"
 
 #: monoscript-IPCN
 msgid "Invalid parameters (Classname could not be determined)"
-msgstr "無効なパラメータ（クラス名を特定できません）"
+msgstr "無効なパラメータ (クラス名を特定できません)"
 
 #: monoscript-IPN
 msgid "Invalid parameters (name could not be determined)"
-msgstr "無効なパラメータ（名前を特定できません）"
+msgstr "無効なパラメータ (名前を特定できません)"
 
 #: monoscript-CNBF
 msgid " could not be found"

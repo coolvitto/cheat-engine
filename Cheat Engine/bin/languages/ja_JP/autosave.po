@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cheat Engine 7.6.6\n"
+"Project-Id-Version: Cheat Engine 7.7.3\n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
 "Last-Translator: coolvitto\n"
@@ -49,4 +49,4 @@ msgstr "自動保存"
 
 #: autosave-CEdn
 msgid "Cheat Engine did not properly close last time. Do you wish to restore your work?"
-msgstr "前回、Cheat Engine が正しく終了しませんでした。作業を復元しますか？"
+msgstr "前回、Cheat Engine が正しく終了しませんでした。作業を復元しますか?"

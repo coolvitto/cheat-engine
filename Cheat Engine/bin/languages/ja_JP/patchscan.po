@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cheat Engine 7.6.6\n"
+"Project-Id-Version: Cheat Engine 7.7.3\n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
 "Last-Translator: coolvitto\n"
@@ -32,7 +32,7 @@ msgstr "モジュールリスト"
 
 #: patchscan-stmtsfp
 msgid "Select the modules to scan for patches. Hold shift/ctrl to select multiple modules"
-msgstr "パッチをスキャンするモジュールを選択してください。Shift/Ctrlキーを押すと複数選択できます"
+msgstr "パッチをスキャンするモジュールを選択してください。Shift/Ctrl キーを押すと複数選択できます"
 
 #: patchscan-ok
 msgid "  OK  "
@@ -44,7 +44,7 @@ msgstr "キャンセル"
 
 #: patchscan-scanning
 msgid "Scanning: %s"
-msgstr "スキャン中：%s"
+msgstr "スキャン中 : %s"
 
 #: patchscan-ei
 msgid "Error in "

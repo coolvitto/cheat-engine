@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cheat Engine 7.6.6\n"
+"Project-Id-Version: Cheat Engine 7.7.3\n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
 "Last-Translator: coolvitto\n"
@@ -21,11 +21,11 @@ msgstr "バージョンを確認できません (無効なコンテンツ)"
 
 #: VC-CFNV
 msgid "Check for new version"
-msgstr "新バージョンの確認"
+msgstr "更新の確認"
 
 #: VC-NCA
 msgid "Cheat Engine %s is available at www.cheatengine.org. Go there now?"
-msgstr "Cheat Engine %s が www.cheatengine.org で利用可能です。今すぐアクセスしますか？"
+msgstr "Cheat Engine %s が www.cheatengine.org で利用可能です。今すぐアクセスしますか?"
 
 #: VC-UP2D
 msgid "You are up to date. The latest version is %s"
@@ -41,7 +41,7 @@ msgstr "%s に更新"
 
 #: VC-UPDATETO
 msgid "In how many days should I notify you again?"
-msgstr "次回の通知は何日後にしますか？"
+msgstr "次回の通知は何日後にしますか?"
 
 #: VC-SETTINGS-TEXT
 msgid "Check for updates when Cheat Engine starts"

@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cheat Engine 7.6.6\n"
+"Project-Id-Version: Cheat Engine 7.7.3\n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
 "Last-Translator: coolvitto\n"
@@ -13,23 +13,23 @@ msgstr ""
 
 #: java-AAF
 msgid "Auto assembler failed:"
-msgstr "自動アセンブラ失敗："
+msgstr "自動アセンブラ失敗 :"
 
 #: java-JEST
 msgid "Java:eventserver terminated"
-msgstr "Java：イベントサーバー終了"
+msgstr "Java : イベントサーバー終了"
 
 #: java-JD
 msgid "Java:Disconnected"
-msgstr "Java：切断"
+msgstr "Java : 切断"
 
 #: java-JUER
 msgid "Java:Unexpected event received"
-msgstr "Java：予期しないイベントを受信"
+msgstr "Java : 予期しないイベントを受信"
 
 #: java-JEHT
 msgid "Java:Event handler terminating"
-msgstr "Java：イベントハンドラ終了中"
+msgstr "Java : イベントハンドラ終了中"
 
 #: java-IJS
 msgid "Invalid java signature"
@@ -113,7 +113,7 @@ msgstr "最初のスキャン"
 
 #: java-JVScanner
 msgid "Java Variable Scanner"
-msgstr "Java変数スキャナ"
+msgstr "Java 変数スキャナ"
 
 #: java-Value
 msgid "Value"
@@ -125,7 +125,7 @@ msgstr "次のスキャン"
 
 #: java-Found
 msgid "Found:"
-msgstr "見つかった数："
+msgstr "見つかった数 :"
 
 #: java-FWATV
 msgid "Find what accesses this value"
@@ -149,15 +149,15 @@ msgstr "メソッド編集"
 
 #: java-AJF
 msgid "Activate java features"
-msgstr "Java機能を有効化"
+msgstr "Java 機能を有効化"
 
 #: java-DJC
 msgid "Dissect java classes"
-msgstr "Javaクラス解析"
+msgstr "Java クラス解析"
 
 #: java-JVScan
 msgid "Java variable scan"
-msgstr "Java変数スキャン"
+msgstr "Java 変数スキャン"
 
 #: java-DCP
 msgid "Debug child processes"
@@ -165,19 +165,19 @@ msgstr "子プロセスをデバッグ"
 
 #: java-JHDTI
 msgid "The java handler failed to initialize"
-msgstr "Javaハンドラの初期化に失敗しました"
+msgstr "Java ハンドラの初期化に失敗しました"
 
 #: java-SJMIEITTP
 msgid "Show java menu item even if the target process hasn't loaded jvm.dll (Used for the local setEnvironment option)"
-msgstr "対象プロセスが jvm.dll を読み込んでいない場合でも Javaメニュー項目を表示（ローカルsetEnvironmentオプション用）"
+msgstr "対象プロセスが jvm.dll を読み込んでいない場合でも Java メニュー項目を表示 (ローカル setEnvironment オプション用)"
 
 #: javaclass-ICPTE
 msgid "Invalid constant pool tag encountered: "
-msgstr "無効な定数プールタグが見つかりました："
+msgstr "無効な定数プールタグが見つかりました :"
 
 #: javaclass-Tag
 msgid " (tag="
-msgstr "（タグ="
+msgstr " (タグ="
 
 #: javaclass-NAVC
 msgid "Not a valid classfile"
@@ -209,7 +209,7 @@ msgstr "この命令は現在実装されていません"
 
 #: javaclasseditor-UI
 msgid "unknown instruction:"
-msgstr "不明な命令："
+msgstr "不明な命令 :"
 
 #: javaclasseditor-YCORI
 msgid "You can only replace instructions on an instruction boundary"
@@ -257,7 +257,7 @@ msgstr "旧サイズ=%d 新サイズ=%d"
 
 #: javaclasseditor-Method
 msgid "Method: "
-msgstr "メソッド："
+msgstr "メソッド :"
 
 #: javaclasseditor-MS
 msgid "Max Stack"

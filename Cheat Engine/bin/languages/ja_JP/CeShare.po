@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Cheat Engine 7.6.6\n"
+"Project-Id-Version: Cheat Engine 7.7.3\n"
 "POT-Creation-Date: \n"
 "PO-Revision-Date: \n"
 "Last-Translator: coolvitto\n"
@@ -97,11 +97,11 @@ msgstr "アクセスリストを管理"
 
 #: ceshare_frmComments.lblPrevious25.Caption
 msgid "Previous 25"
-msgstr "前の25件"
+msgstr "前の 25件"
 
 #: ceshare_frmComments.lblNext25.Caption
 msgid "Next 25"
-msgstr "次の25件"
+msgstr "次の 25件"
 
 #: ceshare_frmComments.btnSend.Caption
 msgid "   Send   "
@@ -111,9 +111,16 @@ msgstr "    送信    "
 msgid "CEShare Initial Setup"
 msgstr "CEShare 初期設定"
 
+msgid "Enabled"
+msgstr "有効化"
+
 #: ceshare_initiaISetup.CELabel1.Caption
 msgid "CEShare community URL:"
-msgstr "CEShare コミュニティ URL:"
+msgstr "CEShare コミュニティ URL :"
+
+#: ceshare_initiaISetup.CELabel1.Caption
+msgid "CEShare community URL (For writes only)"
+msgstr "CEShare コミュニティ URL (書き込みのみ)"
 
 #: ceshare_initiaISetup.CELabel2.Caption
 msgid "By entering a CEShare URL you will be able to upload and download Cheat Tables from a ceshare server community"
@@ -215,11 +222,11 @@ msgstr "ユーザーを追加"
 
 #: miCheckForCheats.Caption
 msgid "Check for mods/cheats for current process"
-msgstr "現在のプロセスに対するMOD/チートを確認"
+msgstr "現在のプロセスに対する MOD/チートを確認"
 
 #: miRequestCheats.Caption
 msgid "Request and check other requests for mods/cheats for current process"
-msgstr "現在のプロセスに対するMOD/チートのリクエストと他のリクエストを確認"
+msgstr "現在のプロセスに対する MOD/チートのリクエストと他のリクエストを確認"
 
 #: miLoginToSeeMoreOptions.Caption
 msgid "Publish/Update table"
@@ -247,7 +254,7 @@ msgid ""
 "of this code to generate the identifier?"
 msgstr ""
 "このプロセスは、同じ名前の他のプロセスと区別するための特別な識別子を必要とします。この識別子を生成するには、以下のコードが必要です。識別子を生成するために、このコードの実行に"
-"同意しますか？"
+"同意しますか?"
 
 #: Error
 msgid "Error:"
@@ -287,7 +294,7 @@ msgstr "チェックすると、ceshare テーブルを読み込む際にログ�
 
 #: ceshare_permissions
 msgid "Are you sure you wish to change the owner?"
-msgstr "所有者を変更してもよろしいですか？"
+msgstr "所有者を変更してもよろしいですか?"
 
 #: ceshare_permissions1
 msgid "Access has been updated"
@@ -295,7 +302,7 @@ msgstr "アクセスが更新されました"
 
 #: ceshare_publish
 msgid "Are you sure you wish to delete this table?"
-msgstr "このテーブルを削除してもよろしいですか？"
+msgstr "このテーブルを削除してもよろしいですか?"
 
 #: ceshare_publish
 msgid "Table successfuly deleted"
@@ -339,19 +346,19 @@ msgstr "無効なバックグラウンド更新クエリリストです"
 
 #: ceshare_publish_TLAN
 msgid "This looks like an empty table. Are you sure?"
-msgstr "これは空のテーブルのようです。よろしいですか？"
+msgstr "これは空のテーブルのようです。よろしいですか?"
 
 #: ceshare_publish
 msgid "Are you sure you wish to let 'Everyone' overwrite your table in the ceshare system ?"
-msgstr "ceshare システムであなたのテーブルを「Everyone」に上書きさせてもよろしいですか？"
+msgstr "ceshare システムであなたのテーブルを「Everyone」に上書きさせてもよろしいですか?"
 
 #: ceshare_publish
 msgid "Do you wish to sign this table?"
-msgstr "このテーブルに署名しますか？"
+msgstr "このテーブルに署名しますか?"
 
 #: ceshare_querycheats
 msgid "Contact who?"
-msgstr "誰に連絡しますか？"
+msgstr "誰に連絡しますか?"
 
 #: ceshare_querycheats
 msgid "Site Admin"
@@ -397,4 +404,4 @@ msgstr "次 (25)"
 msgid "The current table is trying to load obfuscated code. This often means mallicious intent as tables are supposed to be public. Do you wish to execute this lua code anyhow?"
 msgstr ""
 "現在のテーブルは難読化されたコードを読み込もうとしています。テーブルは公開されるべきものであるため、これは多くの場合、悪意のある意図を意味します。それでもこの Lua コードを実行"
-"しますか？"
+"しますか?"
